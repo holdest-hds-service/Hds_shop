@@ -842,8 +842,28 @@ Il le scannera pour valider la livraison
 <footer style="padding:24px 16px;text-align:center;border-top:1px solid var(--border);margin-top:16px;">
 <h2 style="font-size:14px;color:var(--yellow);margin-bottom:10px;">🛒 H.D.S SHOP - Épicerie en ligne Marseille</h2>
 <p style="font-size:11px;color:var(--text-dim);margin-bottom:6px;">📞 <a href="tel:+33759457539" style="color:var(--yellow);text-decoration:none;font-weight:600;">07 59 45 75 39</a></p>
+
+<div style="margin:12px 0;">
+<div class="snapchat-creative-kit-share"
+     data-share-url="https://holdest-hds-service.github.io/Hds_shop/"></div>
+</div>
+
 <p style="font-size:10px;color:var(--text-dim);">© 2024 H.D.S SHOP • Marseille 13014</p>
 </footer>
+
+<script>
+window.snapKitInit = function () {
+  snap.creativekit.initalizeShareButtons(
+    document.getElementsByClassName('snapchat-creative-kit-share'));
+};
+(function (d, s, id) {
+  var js, sjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "https://sdk.snapkit.com/js/v1/create.js";
+  sjs.parentNode.insertBefore(js, sjs);
+})(document, 'script', 'snapkit-creative-kit-sdk');
+</script>
 </div>
 </div>
 
